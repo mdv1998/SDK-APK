@@ -1,0 +1,237 @@
+{
+  "sdks": [
+    {
+      "id": "appmetrica",
+      "name": "Yandex AppMetrica",
+      "category": "analytics",
+      "package_prefixes": [
+        "io.appmetrica.analytics",
+        "com.yandex.metrica"
+      ],
+      "manifest_signatures": [
+        "io.appmetrica.analytics.internal.AppMetricaService",
+        "com.yandex.metrica.IMetricaService"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/appmetrica/appmetrica-sdk-android"
+    },
+    {
+      "id": "rustore-push",
+      "name": "RuStore Push SDK",
+      "category": "push",
+      "package_prefixes": [
+        "ru.rustore.sdk.push",
+        "ru.rustore.sdk.pushclient"
+      ],
+      "manifest_signatures": [
+        "ru.rustore.sdk.pushclient.MESSAGING_EVENT",
+        "ru.rustore.sdk.push.messaging.RuStoreMessagingService"
+      ],
+      "native_libs": [],
+      "official_repo": "https://maven.rustore.ru"
+    },
+    {
+      "id": "vk-id",
+      "name": "VK ID SDK",
+      "category": "auth",
+      "package_prefixes": [
+        "com.vk.id",
+        "com.vk.auth",
+        "com.vk.push"
+      ],
+      "manifest_signatures": [
+        "com.vk.id.captcha.init.SdkInitContentProvider",
+        "com.vk.id.captcha.web.VKCaptchaWebViewActivity",
+        "com.vk.auth.DefaultAuthActivity"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/VKCOM/vkid-android-sdk"
+    },
+    {
+      "id": "rustore-pay",
+      "name": "RuStore Pay SDK",
+      "category": "payments",
+      "package_prefixes": [
+        "ru.rustore.sdk.pay",
+        "ru.rustore.sdk.billingclient"
+      ],
+      "manifest_signatures": [
+        "ru.rustore.sdk.pay.internal.presentation.ui.PayActivity",
+        "ru.rustore.sdk.billingclient.presentation.BillingActivity"
+      ],
+      "native_libs": [],
+      "official_repo": "https://maven.rustore.ru"
+    },
+    {
+      "id": "mytracker",
+      "name": "VK MyTracker SDK",
+      "category": "analytics",
+      "package_prefixes": [
+        "com.my.tracker"
+      ],
+      "manifest_signatures": [
+        "MYTRACKER_APK_PREINSTALL_PARAMS",
+        "com.my.tracker.MyTracker"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/mytracker/mytracker-sdk-android"
+    },
+    {
+      "id": "yandex-maps",
+      "name": "Yandex MapKit",
+      "category": "maps",
+      "package_prefixes": [
+        "com.yandex.maps.runtime",
+        "com.yandex.mapkit",
+        "yandex.maps.runtime.stl.linkage"
+      ],
+      "manifest_signatures": [
+        "com.yandex.android.geo.API_KEY"
+      ],
+      "native_libs": [
+        "libyandex-mapkit-native.so"
+      ],
+      "official_repo": "https://maven.google.com"
+    },
+    {
+      "id": "sber-id",
+      "name": "Sber ID SDK",
+      "category": "auth",
+      "package_prefixes": [
+        "ru.sberbank.sberid",
+        "sid.sdk"
+      ],
+      "manifest_signatures": [
+        "sid.sdk.ui.screens.view.webview.SIDWebAuth",
+        "sid.sdk.ui.screens.view.webview.SIDWebAuthActivity"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/sberbank"
+    },
+    {
+      "id": "tinkoff-acquiring",
+      "name": "T-Bank Acquiring SDK",
+      "category": "payments",
+      "package_prefixes": [
+        "ru.tinkoff.acquiring.sdk",
+        "ru.tinkoff.core.tinkoffUi"
+      ],
+      "manifest_signatures": [
+        "ru.tinkoff.core.tinkoffUi.webView.TinkoffWebViewAuthActivity",
+        "ru.tinkoff.acquiring.sdk.ui.activities.PaymentActivity"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/Tinkoff/acquiring-sdk-android"
+    },
+    {
+      "id": "firebase-fcm",
+      "name": "Firebase Cloud Messaging",
+      "category": "push",
+      "package_prefixes": [
+        "com.google.firebase.messaging"
+      ],
+      "manifest_signatures": [
+        "com.google.firebase.messaging.FirebaseMessagingService"
+      ],
+      "native_libs": [],
+      "official_repo": "https://maven.google.com"
+    },
+    {
+      "id": "sentry-android",
+      "name": "Sentry Android SDK",
+      "category": "crash_reporting",
+      "package_prefixes": [
+        "io.sentry",
+        "io.sentry.android"
+      ],
+      "manifest_signatures": [
+        "io.sentry.dsn",
+        "io.sentry.android.core.SentryInitProvider"
+      ],
+      "native_libs": [
+        "libsentry.so"
+      ],
+      "official_repo": "https://github.com/getsentry/sentry-java"
+    },
+    {
+      "id": "yandex-ads",
+      "name": "Yandex Mobile Ads",
+      "category": "ads",
+      "package_prefixes": [
+        "com.yandex.mobile.ads"
+      ],
+      "manifest_signatures": [
+        "com.yandex.mobile.ads.common.AdActivity"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/yandexmobile/yandex-ads-sdk-android"
+    },
+    {
+      "id": "sberpay",
+      "name": "SberPay SDK",
+      "category": "payments",
+      "package_prefixes": [
+        "ru.sberbank.pay"
+      ],
+      "manifest_signatures": [
+        "ru.sberbank.pay.SberPayActivity"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/sberbank"
+    },
+    {
+      "id": "dgis-maps",
+      "name": "2GIS Map SDK",
+      "category": "maps",
+      "package_prefixes": [
+        "ru.dgis.sdk"
+      ],
+      "manifest_signatures": [
+        "ru.dgis.sdk.DGis"
+      ],
+      "native_libs": [
+        "lib2gis_sdk.so"
+      ],
+      "official_repo": "https://github.com/2gis/sdk-android"
+    },
+    {
+      "id": "huawei-push",
+      "name": "Huawei Push Kit",
+      "category": "push",
+      "package_prefixes": [
+        "com.huawei.hms.push"
+      ],
+      "manifest_signatures": [
+        "com.huawei.hms.support.api.push.service.HmsMsgService"
+      ],
+      "native_libs": [],
+      "official_repo": "https://developer.huawei.com/repo"
+    },
+    {
+      "id": "firebase-crashlytics",
+      "name": "Firebase Crashlytics",
+      "category": "crash_reporting",
+      "package_prefixes": [
+        "com.google.firebase.crashlytics"
+      ],
+      "manifest_signatures": [
+        "com.google.firebase.crashlytics.CrashlyticsInitProvider"
+      ],
+      "native_libs": [],
+      "official_repo": "https://maven.google.com"
+    },
+    {
+      "id": "vk-ads",
+      "name": "VK Ads SDK",
+      "category": "ads",
+      "package_prefixes": [
+        "com.vk.ads"
+      ],
+      "manifest_signatures": [
+        "com.vk.ads.VkAdsInitProvider"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/VKCOM/vk-ads-sdk-android"
+    }
+  ]
+}
