@@ -1,0 +1,248 @@
+{
+  "sdks": [
+    {
+      "id": "rustore-push",
+      "name": "RuStore Push SDK",
+      "category": "push",
+      "package_prefixes": [
+        "ru.rustore.sdk.pushclient"
+      ],
+      "manifest_signatures": [
+        "ru.rustore.sdk.pushclient.project_id",
+        "ru.rustore.sdk.pushclient.MESSAGING_EVENT",
+        "ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider"
+      ],
+      "native_libs": [],
+      "official_repo": "https://nexus-external.rustore.ru/repository/maven-rustore-exposed/"
+    },
+    {
+      "id": "rustore-pay",
+      "name": "RuStore Pay SDK",
+      "category": "payments",
+      "package_prefixes": [
+        "ru.rustore.sdk.pay"
+      ],
+      "manifest_signatures": [
+        "ru.rustore.sdk.pay.internal.presentation.ui.PayActivity"
+      ],
+      "native_libs": [],
+      "official_repo": "https://nexus-external.rustore.ru/repository/maven-rustore-exposed/"
+    },
+    {
+      "id": "rustore-billing",
+      "name": "RuStore Billing Client SDK",
+      "category": "payments",
+      "package_prefixes": [
+        "ru.rustore.sdk.billingclient"
+      ],
+      "manifest_signatures": [],
+      "native_libs": [],
+      "official_repo": "https://nexus-external.rustore.ru/repository/maven-rustore-exposed/"
+    },
+    {
+      "id": "appmetrica",
+      "name": "AppMetrica SDK",
+      "category": "analytics",
+      "package_prefixes": [
+        "io.appmetrica.analytics",
+        "com.yandex.metrica"
+      ],
+      "manifest_signatures": [
+        "io.appmetrica.analytics.internal.AppMetricaService",
+        "com.yandex.metrica.IMetricaService"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/appmetrica/appmetrica-sdk-android"
+    },
+    {
+      "id": "yandex-maps",
+      "name": "Yandex MapKit SDK",
+      "category": "maps",
+      "package_prefixes": [
+        "com.yandex.mapkit"
+      ],
+      "manifest_signatures": [],
+      "native_libs": [],
+      "official_repo": "https://repo.maven.apache.org/maven2/com/yandex/android/maps.mobile/"
+    },
+    {
+      "id": "yandex-ads",
+      "name": "Yandex Mobile Ads SDK",
+      "category": "ads",
+      "package_prefixes": [
+        "com.yandex.mobile.ads"
+      ],
+      "manifest_signatures": [],
+      "native_libs": [],
+      "official_repo": "https://github.com/yandexmobile/yandex-ads-sdk-android"
+    },
+    {
+      "id": "vk-id",
+      "name": "VK ID SDK",
+      "category": "auth",
+      "package_prefixes": [
+        "com.vk.id"
+      ],
+      "manifest_signatures": [],
+      "native_libs": [],
+      "official_repo": "https://github.com/VKCOM/vkid-android-sdk",
+      "excluded_package_prefixes": [
+        "com.vk.id.captcha"
+      ]
+    },
+    {
+      "id": "mytracker",
+      "name": "MyTracker Analytics SDK",
+      "category": "analytics",
+      "package_prefixes": [
+        "com.my.tracker"
+      ],
+      "manifest_signatures": [],
+      "native_libs": [],
+      "official_repo": "https://github.com/myTrackerSDK/mytracker-android"
+    },
+    {
+      "id": "tinkoff-acquiring",
+      "name": "T-Bank Acquiring SDK",
+      "category": "payments",
+      "package_prefixes": [
+        "ru.tinkoff.acquiring.sdk"
+      ],
+      "manifest_signatures": [],
+      "native_libs": [],
+      "official_repo": "https://github.com/tinkoff-mobile-tech/tinkoff-asdk-android"
+    },
+    {
+      "id": "tinkoff-id",
+      "name": "Tinkoff ID Android SDK",
+      "category": "auth",
+      "package_prefixes": [
+        "ru.tinkoff.core.tinkoffauth"
+      ],
+      "manifest_signatures": [],
+      "native_libs": [],
+      "official_repo": "https://github.com/tinkoff-mobile-tech/TinkoffID-Android"
+    },
+    {
+      "id": "dgis-maps",
+      "name": "2GIS Mobile SDK",
+      "category": "maps",
+      "package_prefixes": [
+        "ru.dgis.sdk"
+      ],
+      "manifest_signatures": [],
+      "native_libs": [],
+      "official_repo": "https://artifactory.2gis.dev/sdk-maven-release/"
+    },
+    {
+      "id": "huawei-push",
+      "name": "Huawei HMS Push Kit",
+      "category": "push",
+      "package_prefixes": [
+        "com.huawei.hms.push"
+      ],
+      "manifest_signatures": [
+        "com.huawei.push.action.MESSAGING_EVENT",
+        "com.huawei.hms.support.api.push.service.HmsMsgService"
+      ],
+      "native_libs": [],
+      "official_repo": "https://developer.huawei.com/repo/"
+    },
+    {
+      "id": "firebase-fcm",
+      "name": "Firebase Cloud Messaging",
+      "category": "push",
+      "package_prefixes": [
+        "com.google.firebase.messaging"
+      ],
+      "manifest_signatures": [
+        "com.google.firebase.messaging.FirebaseMessagingService",
+        "com.google.firebase.iid.FirebaseInstanceIdReceiver"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/firebase/firebase-android-sdk/tree/main/firebase-messaging"
+    },
+    {
+      "id": "firebase-analytics",
+      "name": "Google Analytics for Firebase",
+      "category": "analytics",
+      "package_prefixes": [
+        "com.google.firebase.analytics"
+      ],
+      "manifest_signatures": [
+        "com.google.android.gms.measurement.AppMeasurementService"
+      ],
+      "native_libs": [],
+      "official_repo": "https://dl.google.com/dl/android/maven2/com/google/firebase/firebase-analytics/"
+    },
+    {
+      "id": "firebase-crashlytics",
+      "name": "Firebase Crashlytics",
+      "category": "crash_reporting",
+      "package_prefixes": [
+        "com.google.firebase.crashlytics"
+      ],
+      "manifest_signatures": [
+        "com.google.firebase.crashlytics.startup.CrashlyticsInitProvider"
+      ],
+      "native_libs": [
+        "libcrashlytics.so"
+      ],
+      "official_repo": "https://github.com/firebase/firebase-android-sdk/tree/main/firebase-crashlytics"
+    },
+    {
+      "id": "sentry-android",
+      "name": "Sentry Android SDK",
+      "category": "crash_reporting",
+      "package_prefixes": [
+        "io.sentry.android"
+      ],
+      "manifest_signatures": [
+        "io.sentry.android.core.SentryInitProvider"
+      ],
+      "native_libs": [
+        "libsentry.so",
+        "libsentry-android.so"
+      ],
+      "official_repo": "https://github.com/getsentry/sentry-java"
+    },
+    {
+      "id": "google-maps",
+      "name": "Google Maps SDK for Android",
+      "category": "maps",
+      "package_prefixes": [
+        "com.google.android.gms.maps",
+        "com.google.android.libraries.maps"
+      ],
+      "manifest_signatures": [
+        "com.google.android.geo.API_KEY"
+      ],
+      "native_libs": [],
+      "official_repo": "https://dl.google.com/dl/android/maven2/com/google/android/gms/play-services-maps/"
+    },
+    {
+      "id": "google-mobile-ads",
+      "name": "Google Mobile Ads SDK",
+      "category": "ads",
+      "package_prefixes": [
+        "com.google.android.gms.ads"
+      ],
+      "manifest_signatures": [
+        "com.google.android.gms.ads.MobileAdsInitProvider"
+      ],
+      "native_libs": [],
+      "official_repo": "https://dl.google.com/dl/android/maven2/com/google/android/gms/play-services-ads/"
+    },
+    {
+      "id": "androidx-room",
+      "name": "AndroidX Room",
+      "category": "utility",
+      "package_prefixes": [
+        "androidx.room"
+      ],
+      "manifest_signatures": [],
+      "native_libs": [],
+      "official_repo": "https://dl.google.com/dl/android/maven2/androidx/room/room-runtime/"
+    }
+  ]
+}
