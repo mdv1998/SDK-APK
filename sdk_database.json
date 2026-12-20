@@ -1,0 +1,266 @@
+{
+  "sdks": [
+    {
+      "id": "rustore-push",
+      "name": "RuStore Push SDK",
+      "category": "push",
+      "package_prefixes": [
+        "ru.rustore.sdk.pushclient"
+      ],
+      "manifest_signatures": [
+        "ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider",
+        "ru.rustore.sdk.pushclient.internal.arbiter.ArbiterBroadcastReceiver"
+      ],
+      "native_libs": [],
+      "official_repo": "https://nexus-external.rustore.ru/repository/maven-rustore-exposed/"
+    },
+    {
+      "id": "rustore-referrer",
+      "name": "RuStore Install Referrer SDK",
+      "category": "analytics",
+      "package_prefixes": [
+        "ru.rustore.sdk.install.referrer"
+      ],
+      "manifest_signatures": [
+        "ru.rustore.sdk.install.referrer.InstallReferrerContentProvider"
+      ],
+      "native_libs": [],
+      "official_repo": "https://nexus-external.rustore.ru/repository/maven-rustore-exposed/"
+    },
+    {
+      "id": "appmetrica",
+      "name": "AppMetrica SDK for Android",
+      "category": "analytics",
+      "package_prefixes": [
+        "io.appmetrica.analytics",
+        "com.yandex.metrica"
+      ],
+      "manifest_signatures": [
+        "io.appmetrica.analytics.internal.AppMetricaService",
+        "com.yandex.metrica.MetricaService"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/appmetrica/appmetrica-sdk-android"
+    },
+    {
+      "id": "yandex-mapkit",
+      "name": "Yandex MapKit",
+      "category": "maps",
+      "package_prefixes": [
+        "com.yandex.mapkit"
+      ],
+      "manifest_signatures": [
+        "yandex.maps.runtime.stl.linkage"
+      ],
+      "native_libs": [
+        "libmaps-mobile.so"
+      ],
+      "official_repo": "https://repo.maven.apache.org/maven2/com/yandex/android/maps/mobile/"
+    },
+    {
+      "id": "vk-id",
+      "name": "VK ID SDK",
+      "category": "auth",
+      "package_prefixes": [
+        "com.vk.id"
+      ],
+      "manifest_signatures": [
+        "com.vk.id.internal.auth.AuthActivity",
+        "com.vk.id.internal.auth.RedirectUriReceiverActivity"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/VKCOM/vkid-android-sdk"
+    },
+    {
+      "id": "mytracker",
+      "name": "myTracker Android SDK",
+      "category": "analytics",
+      "package_prefixes": [
+        "com.my.tracker"
+      ],
+      "manifest_signatures": [],
+      "native_libs": [],
+      "official_repo": "https://github.com/myTrackerSDK/mytracker-android"
+    },
+    {
+      "id": "hms-push",
+      "name": "HUAWEI Push Kit",
+      "category": "push",
+      "package_prefixes": [
+        "com.huawei.hms.push",
+        "com.huawei.hms.support.api.push"
+      ],
+      "manifest_signatures": [
+        "com.huawei.hms.support.api.push.PushMsgReceiver",
+        "com.huawei.hms.support.api.push.PushReceiver"
+      ],
+      "native_libs": [],
+      "official_repo": "https://developer.huawei.com/repo/com/huawei/hms/push/"
+    },
+    {
+      "id": "fcm",
+      "name": "Firebase Cloud Messaging",
+      "category": "push",
+      "package_prefixes": [
+        "com.google.firebase.messaging"
+      ],
+      "manifest_signatures": [
+        "com.google.firebase.messaging.FirebaseMessagingService",
+        "com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/firebase/firebase-android-sdk"
+    },
+    {
+      "id": "firebase-analytics",
+      "name": "Google Analytics for Firebase",
+      "category": "analytics",
+      "package_prefixes": [
+        "com.google.firebase.analytics"
+      ],
+      "manifest_signatures": [
+        "com.google.android.gms.measurement.AppMeasurementJobService",
+        "firebase_analytics_collection_enabled"
+      ],
+      "native_libs": [],
+      "official_repo": "https://maven.google.com/web/index.html#com.google.firebase:firebase-analytics"
+    },
+    {
+      "id": "crashlytics",
+      "name": "Firebase Crashlytics",
+      "category": "crash_reporting",
+      "package_prefixes": [
+        "com.google.firebase.crashlytics"
+      ],
+      "manifest_signatures": [
+        "com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/firebase/firebase-android-sdk"
+    },
+    {
+      "id": "firebase-auth",
+      "name": "Firebase Authentication",
+      "category": "auth",
+      "package_prefixes": [
+        "com.google.firebase.auth"
+      ],
+      "manifest_signatures": [
+        "com.google.firebase.auth.internal.GenericIdpActivity",
+        "com.google.firebase.auth.internal.RecaptchaActivity"
+      ],
+      "native_libs": [],
+      "official_repo": "https://maven.google.com/web/index.html#com.google.firebase:firebase-auth"
+    },
+    {
+      "id": "play-billing",
+      "name": "Google Play Billing Library",
+      "category": "payments",
+      "package_prefixes": [
+        "com.android.billingclient.api"
+      ],
+      "manifest_signatures": [
+        "com.android.billingclient.api.ProxyBillingActivity",
+        "com.google.android.play.billingclient.version"
+      ],
+      "native_libs": [],
+      "official_repo": "https://maven.google.com/web/index.html#com.android.billingclient:billing"
+    },
+    {
+      "id": "yandex-ads",
+      "name": "Yandex Mobile Ads SDK",
+      "category": "ads",
+      "package_prefixes": [
+        "com.yandex.mobile.ads"
+      ],
+      "manifest_signatures": [
+        "com.yandex.mobile.ads.common.AdActivity",
+        "com.yandex.mobile.ads.core.initializer.MobileAdsInitializeProvider"
+      ],
+      "native_libs": [],
+      "official_repo": "https://repo.maven.apache.org/maven2/com/yandex/android/mobileads/"
+    },
+    {
+      "id": "appsflyer",
+      "name": "AppsFlyer Android SDK",
+      "category": "analytics",
+      "package_prefixes": [
+        "com.appsflyer"
+      ],
+      "manifest_signatures": [
+        "com.appsflyer.lvl.LVLInitProvider",
+        "com.appsflyer.SingleInstallBroadcastReceiver"
+      ],
+      "native_libs": [],
+      "official_repo": "https://repo.maven.apache.org/maven2/com/appsflyer/af-android-sdk/"
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry Android SDK",
+      "category": "crash_reporting",
+      "package_prefixes": [
+        "io.sentry.android.core"
+      ],
+      "manifest_signatures": [
+        "io.sentry.android.core.SentryInitProvider"
+      ],
+      "native_libs": [
+        "libsentry-android.so",
+        "libsentry.so"
+      ],
+      "official_repo": "https://github.com/getsentry/sentry-java"
+    },
+    {
+      "id": "maplibre",
+      "name": "MapLibre Native for Android",
+      "category": "maps",
+      "package_prefixes": [
+        "org.maplibre.android"
+      ],
+      "manifest_signatures": [],
+      "native_libs": [
+        "libmaplibre.so"
+      ],
+      "official_repo": "https://github.com/maplibre/maplibre-native"
+    },
+    {
+      "id": "tinkoff-acquiring",
+      "name": "Tinkoff Acquiring SDK",
+      "category": "payments",
+      "package_prefixes": [
+        "ru.tinkoff.acquiring.sdk"
+      ],
+      "manifest_signatures": [],
+      "native_libs": [],
+      "official_repo": "https://github.com/tinkoff-mobile-tech/tinkoff-asdk-android"
+    },
+    {
+      "id": "mytarget",
+      "name": "myTarget SDK",
+      "category": "ads",
+      "package_prefixes": [
+        "com.my.target"
+      ],
+      "manifest_signatures": [
+        "com.my.target.common.MyTargetActivity"
+      ],
+      "native_libs": [],
+      "official_repo": "https://github.com/myTargetSDK/mytarget-android"
+    },
+    {
+      "id": "appmetrica-push",
+      "name": "AppMetrica Push SDK",
+      "category": "push",
+      "package_prefixes": [
+        "com.yandex.metrica.push",
+        "io.appmetrica.analytics.push"
+      ],
+      "manifest_signatures": [
+        "com.yandex.metrica.push.service.PushService",
+        "com.yandex.metrica.push.service.PushJobService"
+      ],
+      "native_libs": [],
+      "official_repo": "https://repo.maven.apache.org/maven2/io/appmetrica/analytics/push/"
+    }
+  ]
+}
