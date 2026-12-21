@@ -1,0 +1,21 @@
+﻿app_name,source,sdk_count,sdk_id,sdk_name,category,confidence,evidence
+2GIS,apk\2GIS.apk,2,appmetrica,Yandex AppMetrica,analytics,high,dex package: io.appmetrica.analytics
+2GIS,apk\2GIS.apk,2,firebase-analytics,Google Analytics for Firebase,analytics,high,dex signature: com.google.android.gms.measurement.AppMeasurementService | manifest: com.google.android.gms.measurement.AppMeasurementService
+Avito,apk\Avito.apk,3,appmetrica,Yandex AppMetrica,analytics,high,dex package: io.appmetrica.analytics
+Avito,apk\Avito.apk,3,firebase-analytics,Google Analytics for Firebase,analytics,high,dex signature: com.google.android.gms.measurement.AppMeasurementService | manifest: com.google.android.gms.measurement.AppMeasurementService
+Avito,apk\Avito.apk,3,sentry-android,Sentry Android Crash Reporting,crash_reporting,high,dex package: io.sentry.android | dex signature: io.sentry.android.core.SentryInitProvider | manifest: io.sentry.android.core.SentryInitProvider | native library: lib/arm64-v8a/libsentry.so
+Ozon,apk\Ozon.apk,2,appmetrica,Yandex AppMetrica,analytics,high,dex package: io.appmetrica.analytics
+Ozon,apk\Ozon.apk,2,sentry-android,Sentry Android Crash Reporting,crash_reporting,high,dex package: io.sentry.android | dex signature: io.sentry.android.core.SentryInitProvider | manifest: io.sentry.android.core.SentryInitProvider | native library: lib/arm64-v8a/libsentry.so
+RUTUBE,apk\RUTUBE.apk,3,appmetrica,Yandex AppMetrica,analytics,high,dex package: io.appmetrica.analytics
+RUTUBE,apk\RUTUBE.apk,3,yandex-ads,Yandex Mobile Ads SDK,ads,high,dex package: com.yandex.mobile.ads | dex signature: com.yandex.mobile.ads.common.AdActivity | manifest: com.yandex.mobile.ads.common.AdActivity
+RUTUBE,apk\RUTUBE.apk,3,firebase-fcm,Firebase Cloud Messaging,push,high,dex package: com.google.firebase.messaging | dex signature: com.google.firebase.messaging.FirebaseMessagingService | manifest: com.google.firebase.messaging.FirebaseMessagingService
+Sberbank,apk\Sberbank.apk,2,appmetrica,Yandex AppMetrica,analytics,high,dex package: io.appmetrica.analytics
+Sberbank,apk\Sberbank.apk,2,huawei-push,Huawei HMS Push SDK,push,high,dex signature: com.huawei.hms.support.api.push.service.HmsMsgService | manifest: com.huawei.hms.support.api.push.service.HmsMsgService
+T-Bank,apk\T-Bank.apk,1,appmetrica,Yandex AppMetrica,analytics,high,dex package: io.appmetrica.analytics
+Telegram,apk\Telegram.apk,1,firebase-fcm,Firebase Cloud Messaging,push,high,dex package: com.google.firebase.messaging | dex signature: com.google.firebase.messaging.FirebaseMessagingService | manifest: com.google.firebase.messaging.FirebaseMessagingService
+Wildberries,apk\Wildberries.apk,1,appmetrica,Yandex AppMetrica,analytics,high,dex package: io.appmetrica.analytics
+Yandex_Maps,apk\Yandex_Maps.apk,2,appmetrica,Yandex AppMetrica,analytics,high,dex package: io.appmetrica.analytics
+Yandex_Maps,apk\Yandex_Maps.apk,2,firebase-analytics,Google Analytics for Firebase,analytics,high,dex signature: com.google.android.gms.measurement.AppMeasurementService | manifest: com.google.android.gms.measurement.AppMeasurementService
+Yandex_Music,apk\Yandex_Music.apk,3,appmetrica,Yandex AppMetrica,analytics,high,dex package: io.appmetrica.analytics
+Yandex_Music,apk\Yandex_Music.apk,3,yandex-ads,Yandex Mobile Ads SDK,ads,high,dex package: com.yandex.mobile.ads | dex signature: com.yandex.mobile.ads.common.AdActivity | manifest: com.yandex.mobile.ads.common.AdActivity
+Yandex_Music,apk\Yandex_Music.apk,3,firebase-fcm,Firebase Cloud Messaging,push,high,dex package: com.google.firebase.messaging | dex signature: com.google.firebase.messaging.FirebaseMessagingService | manifest: com.google.firebase.messaging.FirebaseMessagingService
