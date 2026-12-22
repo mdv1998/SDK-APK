@@ -1,0 +1,148 @@
+{
+  "sdks": [
+    {
+      "id": "appmetrica",
+      "name": "AppMetrica",
+      "category": "analytics",
+      "package_prefixes": ["io.appmetrica.analytics", "com.yandex.android"],
+      "manifest_signatures": ["io.appmetrica.analytics", "ymp_hms_default_app_id", "YandexMetricaPush"],
+      "native_libs": ["libappmetrica.so"],
+      "official_repo": "https://github.com/yandexmobile/metrica-sdk-android"
+    },
+    {
+      "id": "firebase-analytics",
+      "name": "Firebase Analytics",
+      "category": "analytics",
+      "package_prefixes": ["com.google.firebase.analytics", "com.google.android.gms.measurement"],
+      "manifest_signatures": ["com.google.firebase.analytics", "firebase_analytics_collection_enabled"],
+      "native_libs": [],
+      "official_repo": "https://github.com/firebase/firebase-android-sdk"
+    },
+    {
+      "id": "firebase-crashlytics",
+      "name": "Firebase Crashlytics",
+      "category": "crash_reporting",
+      "package_prefixes": ["com.google.firebase.crashlytics", "com.google.firebase.crash"],
+      "manifest_signatures": ["com.google.firebase.crashlytics", "firebase_crashlytics_collection_enabled"],
+      "native_libs": ["libcrashlytics.so", "libcrashlytics-common.so"],
+      "official_repo": "https://github.com/firebase/firebase-android-sdk"
+    },
+    {
+      "id": "fcm",
+      "name": "Firebase Cloud Messaging",
+      "category": "push",
+      "package_prefixes": ["com.google.firebase.messaging", "com.google.firebase.iid"],
+      "manifest_signatures": ["com.google.firebase.messaging", "FirebaseMessagingService"],
+      "native_libs": [],
+      "official_repo": "https://github.com/firebase/firebase-android-sdk"
+    },
+    {
+      "id": "rustore-push",
+      "name": "RuStore Push SDK",
+      "category": "push",
+      "package_prefixes": ["ru.rustore.sdk.pushclient", "com.vk.push"],
+      "manifest_signatures": ["RuStoreMessagingService", "ru.rustore.sdk.pushclient", "com.vk.push"],
+      "native_libs": ["libsecrets.so"],
+      "official_repo": "https://github.com/rustore/android-sdk-push"
+    },
+    {
+      "id": "huawei-hms-push",
+      "name": "Huawei HMS Push Kit",
+      "category": "push",
+      "package_prefixes": ["com.huawei.hms.push", "com.huawei.agconnect"],
+      "manifest_signatures": ["HmsMessageService", "com.huawei.hms.push", "agconnect-services"],
+      "native_libs": ["libhms_push.so"],
+      "official_repo": "https://github.com/HMS-Core/hms-push-serverdemo"
+    },
+    {
+      "id": "vk-id",
+      "name": "VK ID SDK",
+      "category": "auth",
+      "package_prefixes": ["com.vk.id", "com.vk.sdk"],
+      "manifest_signatures": ["com.vk.id", "VKID", "com.vk.sdk.VKSdk"],
+      "native_libs": ["libvksdk.so"],
+      "official_repo": "https://github.com/VKCOM/vkid-android-sdk"
+    },
+    {
+      "id": "yandex-id",
+      "name": "Yandex ID SDK",
+      "category": "auth",
+      "package_prefixes": ["com.yandex.auth", "ru.yandex.auth"],
+      "manifest_signatures": ["YandexAuth", "com.yandex.auth"],
+      "native_libs": [],
+      "official_repo": "https://github.com/yandexmobile/yandex-auth-sdk-android"
+    },
+    {
+      "id": "gosuslugi-auth",
+      "name": "Госуслуги SDK (ЕСИА)",
+      "category": "auth",
+      "package_prefixes": ["ru.gosuslugi", "com.gosuslugi"],
+      "manifest_signatures": ["ru.gosuslugi", "ESIA"],
+      "native_libs": [],
+      "official_repo": "https://github.com/gosuslugi/esia-sdk-android"
+    },
+    {
+      "id": "sberbank-pay",
+      "name": "SberBank Pay SDK",
+      "category": "payments",
+      "package_prefixes": ["ru.sberbank.sdk", "com.sberbank"],
+      "manifest_signatures": ["ru.sberbank.sdk", "SberPay"],
+      "native_libs": ["libsberpay.so"],
+      "official_repo": "https://github.com/sberbank/sberbank-pay-sdk-android"
+    },
+    {
+      "id": "yookassa",
+      "name": "YooKassa SDK",
+      "category": "payments",
+      "package_prefixes": ["ru.yookassa", "com.yookassa"],
+      "manifest_signatures": ["ru.yookassa", "YooKassa"],
+      "native_libs": [],
+      "official_repo": "https://github.com/yookassa/yookassa-sdk-android"
+    },
+    {
+      "id": "2gis-maps",
+      "name": "2GIS Maps SDK",
+      "category": "maps",
+      "package_prefixes": ["ru.dgis", "com.dgis"],
+      "manifest_signatures": ["ru.dgis", "DGisMap"],
+      "native_libs": ["libdgis.so"],
+      "official_repo": "https://github.com/2gis/2gis-maps-sdk-android"
+    },
+    {
+      "id": "yandex-maps",
+      "name": "Yandex Maps SDK",
+      "category": "maps",
+      "package_prefixes": ["ru.yandex.yandexmaps", "com.yandex.mapkit"],
+      "manifest_signatures": ["com.yandex.mapkit", "YandexMapKit"],
+      "native_libs": ["libmapkit.so"],
+      "official_repo": "https://github.com/yandexmobile/yandex-mapkit-sdk-android"
+    },
+    {
+      "id": "vksdk",
+      "name": "VK SDK (Share/Auth)",
+      "category": "utility",
+      "package_prefixes": ["com.vk.sdk", "com.vkontakte.android"],
+      "manifest_signatures": ["com.vk.sdk", "VKCallbackActivity"],
+      "native_libs": [],
+      "official_repo": "https://github.com/VKCOM/vk-android-sdk"
+    },
+    {
+      "id": "mytracker",
+      "name": "MyTracker (VK)",
+      "category": "analytics",
+      "package_prefixes": ["com.my.tracker", "com.mytracker"],
+      "manifest_signatures": ["com.my.tracker", "MyTracker"],
+      "native_libs": ["libmytracker.so"],
+      "official_repo": "https://github.com/my-tracker/my-tracker-android-sdk"
+    },
+    {
+      "id": "adjust",
+      "name": "Adjust SDK",
+      "category": "analytics",
+      "package_prefixes": ["com.adjust.sdk"],
+      "manifest_signatures": ["com.adjust.sdk", "AdjustReferrerReceiver"],
+      "native_libs": ["libadjust.so"],
+      "official_repo": "https://github.com/adjust/android_sdk"
+    }
+  ]
+}
