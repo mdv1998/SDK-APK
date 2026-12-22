@@ -1,0 +1,561 @@
+[
+  {
+    "app_name": "2GIS",
+    "source": "apk/2GIS.apk",
+    "sdk_count": 6,
+    "detected_sdks": [
+      "rustore-push",
+      "appmetrica",
+      "mytracker",
+      "dgis-maps",
+      "firebase-analytics",
+      "firebase-crashlytics"
+    ],
+    "matches": [
+      {
+        "sdk_id": "rustore-push",
+        "sdk_name": "RuStore Push SDK",
+        "category": "push",
+        "confidence": "high",
+        "evidence": [
+          "dex package: ru.rustore.sdk.pushclient",
+          "dex signature: ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider",
+          "manifest: ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider"
+        ]
+      },
+      {
+        "sdk_id": "appmetrica",
+        "sdk_name": "Yandex AppMetrica",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.metrica",
+          "dex package: io.appmetrica.analytics",
+          "dex signature: io.appmetrica.analytics.internal.AppMetricaService",
+          "manifest: io.appmetrica.analytics.internal.AppMetricaService"
+        ]
+      },
+      {
+        "sdk_id": "mytracker",
+        "sdk_name": "MyTracker Analytics",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.my.tracker"
+        ]
+      },
+      {
+        "sdk_id": "dgis-maps",
+        "sdk_name": "2GIS Map SDK",
+        "category": "maps",
+        "confidence": "high",
+        "evidence": [
+          "dex package: ru.dgis.sdk",
+          "native library: lib/arm64-v8a/libbv4android.so"
+        ]
+      },
+      {
+        "sdk_id": "firebase-analytics",
+        "sdk_name": "Google Analytics for Firebase",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.google.firebase.analytics",
+          "dex signature: com.google.android.gms.measurement.AppMeasurementService",
+          "manifest: com.google.android.gms.measurement.AppMeasurementService"
+        ]
+      },
+      {
+        "sdk_id": "firebase-crashlytics",
+        "sdk_name": "Firebase Crashlytics",
+        "category": "crash_reporting",
+        "confidence": "medium",
+        "evidence": [
+          "native library: lib/arm64-v8a/libcrashlytics.so"
+        ]
+      }
+    ],
+    "input_kind": "synthetic_fixture"
+  },
+  {
+    "app_name": "Avito",
+    "source": "apk/Avito.apk",
+    "sdk_count": 5,
+    "detected_sdks": [
+      "appmetrica",
+      "yandex-maps",
+      "firebase-analytics",
+      "sentry-android",
+      "firebase-crashlytics"
+    ],
+    "matches": [
+      {
+        "sdk_id": "appmetrica",
+        "sdk_name": "Yandex AppMetrica",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.metrica",
+          "dex package: io.appmetrica.analytics",
+          "dex signature: io.appmetrica.analytics.internal.AppMetricaService",
+          "manifest: io.appmetrica.analytics.internal.AppMetricaService"
+        ]
+      },
+      {
+        "sdk_id": "yandex-maps",
+        "sdk_name": "Yandex MapKit SDK",
+        "category": "maps",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.mapkit",
+          "native library: lib/arm64-v8a/libmaps-mobile.so"
+        ]
+      },
+      {
+        "sdk_id": "firebase-analytics",
+        "sdk_name": "Google Analytics for Firebase",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.google.firebase.analytics",
+          "dex signature: com.google.android.gms.measurement.AppMeasurementService",
+          "manifest: com.google.android.gms.measurement.AppMeasurementService"
+        ]
+      },
+      {
+        "sdk_id": "sentry-android",
+        "sdk_name": "Sentry Android Crash Reporting",
+        "category": "crash_reporting",
+        "confidence": "high",
+        "evidence": [
+          "dex package: io.sentry.android",
+          "dex signature: io.sentry.android.core.SentryInitProvider",
+          "manifest: io.sentry.android.core.SentryInitProvider",
+          "native library: lib/arm64-v8a/libsentry.so"
+        ]
+      },
+      {
+        "sdk_id": "firebase-crashlytics",
+        "sdk_name": "Firebase Crashlytics",
+        "category": "crash_reporting",
+        "confidence": "medium",
+        "evidence": [
+          "native library: lib/arm64-v8a/libcrashlytics.so"
+        ]
+      }
+    ],
+    "input_kind": "synthetic_fixture"
+  },
+  {
+    "app_name": "Ozon",
+    "source": "apk/Ozon.apk",
+    "sdk_count": 6,
+    "detected_sdks": [
+      "rustore-push",
+      "appmetrica",
+      "yandex-maps",
+      "vk-id",
+      "mytracker",
+      "sentry-android"
+    ],
+    "matches": [
+      {
+        "sdk_id": "rustore-push",
+        "sdk_name": "RuStore Push SDK",
+        "category": "push",
+        "confidence": "high",
+        "evidence": [
+          "dex package: ru.rustore.sdk.pushclient",
+          "dex signature: ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider",
+          "manifest: ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider"
+        ]
+      },
+      {
+        "sdk_id": "appmetrica",
+        "sdk_name": "Yandex AppMetrica",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.metrica",
+          "dex package: io.appmetrica.analytics",
+          "dex signature: io.appmetrica.analytics.internal.AppMetricaService",
+          "manifest: io.appmetrica.analytics.internal.AppMetricaService"
+        ]
+      },
+      {
+        "sdk_id": "yandex-maps",
+        "sdk_name": "Yandex MapKit SDK",
+        "category": "maps",
+        "confidence": "medium",
+        "evidence": [
+          "native library: lib/arm64-v8a/libmaps-mobile.so"
+        ]
+      },
+      {
+        "sdk_id": "vk-id",
+        "sdk_name": "VK ID SDK",
+        "category": "auth",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.vk.id"
+        ]
+      },
+      {
+        "sdk_id": "mytracker",
+        "sdk_name": "MyTracker Analytics",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.my.tracker"
+        ]
+      },
+      {
+        "sdk_id": "sentry-android",
+        "sdk_name": "Sentry Android Crash Reporting",
+        "category": "crash_reporting",
+        "confidence": "high",
+        "evidence": [
+          "dex package: io.sentry.android",
+          "dex signature: io.sentry.android.core.SentryInitProvider",
+          "manifest: io.sentry.android.core.SentryInitProvider",
+          "native library: lib/arm64-v8a/libsentry.so"
+        ]
+      }
+    ],
+    "input_kind": "synthetic_fixture"
+  },
+  {
+    "app_name": "RUTUBE",
+    "source": "apk/RUTUBE.apk",
+    "sdk_count": 4,
+    "detected_sdks": [
+      "appmetrica",
+      "yandex-ads",
+      "firebase-fcm",
+      "google-signin"
+    ],
+    "matches": [
+      {
+        "sdk_id": "appmetrica",
+        "sdk_name": "Yandex AppMetrica",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.metrica",
+          "dex package: io.appmetrica.analytics",
+          "dex signature: io.appmetrica.analytics.internal.AppMetricaService",
+          "manifest: io.appmetrica.analytics.internal.AppMetricaService"
+        ]
+      },
+      {
+        "sdk_id": "yandex-ads",
+        "sdk_name": "Yandex Mobile Ads SDK",
+        "category": "ads",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.mobile.ads",
+          "dex signature: com.yandex.mobile.ads.common.AdActivity",
+          "manifest: com.yandex.mobile.ads.common.AdActivity"
+        ]
+      },
+      {
+        "sdk_id": "firebase-fcm",
+        "sdk_name": "Firebase Cloud Messaging",
+        "category": "push",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.google.firebase.messaging",
+          "dex signature: com.google.firebase.messaging.FirebaseMessagingService",
+          "manifest: com.google.firebase.messaging.FirebaseMessagingService"
+        ]
+      },
+      {
+        "sdk_id": "google-signin",
+        "sdk_name": "Google Sign-In (Google Play services Auth)",
+        "category": "auth",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.google.android.gms.auth.api.signin",
+          "dex signature: com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+          "manifest: com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+        ]
+      }
+    ],
+    "input_kind": "synthetic_fixture"
+  },
+  {
+    "app_name": "Sberbank",
+    "source": "apk/Sberbank.apk",
+    "sdk_count": 3,
+    "detected_sdks": [
+      "rustore-push",
+      "appmetrica",
+      "huawei-push"
+    ],
+    "matches": [
+      {
+        "sdk_id": "rustore-push",
+        "sdk_name": "RuStore Push SDK",
+        "category": "push",
+        "confidence": "high",
+        "evidence": [
+          "dex package: ru.rustore.sdk.pushclient",
+          "dex signature: ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider",
+          "manifest: ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider"
+        ]
+      },
+      {
+        "sdk_id": "appmetrica",
+        "sdk_name": "Yandex AppMetrica",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.metrica",
+          "dex package: io.appmetrica.analytics",
+          "dex signature: io.appmetrica.analytics.internal.AppMetricaService",
+          "manifest: io.appmetrica.analytics.internal.AppMetricaService"
+        ]
+      },
+      {
+        "sdk_id": "huawei-push",
+        "sdk_name": "Huawei HMS Push SDK",
+        "category": "push",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.huawei.hms.push",
+          "dex signature: com.huawei.hms.support.api.push.service.HmsMsgService",
+          "manifest: com.huawei.hms.support.api.push.service.HmsMsgService"
+        ]
+      }
+    ],
+    "input_kind": "synthetic_fixture"
+  },
+  {
+    "app_name": "T-Bank",
+    "source": "apk/T-Bank.apk",
+    "sdk_count": 3,
+    "detected_sdks": [
+      "rustore-push",
+      "appmetrica",
+      "tinkoff-acquiring"
+    ],
+    "matches": [
+      {
+        "sdk_id": "rustore-push",
+        "sdk_name": "RuStore Push SDK",
+        "category": "push",
+        "confidence": "high",
+        "evidence": [
+          "dex package: ru.rustore.sdk.pushclient",
+          "dex signature: ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider",
+          "manifest: ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider"
+        ]
+      },
+      {
+        "sdk_id": "appmetrica",
+        "sdk_name": "Yandex AppMetrica",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.metrica",
+          "dex package: io.appmetrica.analytics",
+          "dex signature: io.appmetrica.analytics.internal.AppMetricaService",
+          "manifest: io.appmetrica.analytics.internal.AppMetricaService"
+        ]
+      },
+      {
+        "sdk_id": "tinkoff-acquiring",
+        "sdk_name": "T-Bank Acquiring SDK",
+        "category": "payments",
+        "confidence": "high",
+        "evidence": [
+          "dex package: ru.tinkoff.acquiring.sdk"
+        ]
+      }
+    ],
+    "input_kind": "synthetic_fixture"
+  },
+  {
+    "app_name": "Telegram",
+    "source": "apk/Telegram.apk",
+    "sdk_count": 1,
+    "detected_sdks": [
+      "firebase-fcm"
+    ],
+    "matches": [
+      {
+        "sdk_id": "firebase-fcm",
+        "sdk_name": "Firebase Cloud Messaging",
+        "category": "push",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.google.firebase.messaging",
+          "dex signature: com.google.firebase.messaging.FirebaseMessagingService",
+          "manifest: com.google.firebase.messaging.FirebaseMessagingService"
+        ]
+      }
+    ],
+    "input_kind": "synthetic_fixture"
+  },
+  {
+    "app_name": "Wildberries",
+    "source": "apk/Wildberries.apk",
+    "sdk_count": 3,
+    "detected_sdks": [
+      "rustore-push",
+      "appmetrica",
+      "mytracker"
+    ],
+    "matches": [
+      {
+        "sdk_id": "rustore-push",
+        "sdk_name": "RuStore Push SDK",
+        "category": "push",
+        "confidence": "high",
+        "evidence": [
+          "dex package: ru.rustore.sdk.pushclient",
+          "dex signature: ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider",
+          "manifest: ru.rustore.sdk.pushclient.provider.RuStorePushClientInitProvider"
+        ]
+      },
+      {
+        "sdk_id": "appmetrica",
+        "sdk_name": "Yandex AppMetrica",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.metrica",
+          "dex package: io.appmetrica.analytics",
+          "dex signature: io.appmetrica.analytics.internal.AppMetricaService",
+          "manifest: io.appmetrica.analytics.internal.AppMetricaService"
+        ]
+      },
+      {
+        "sdk_id": "mytracker",
+        "sdk_name": "MyTracker Analytics",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.my.tracker"
+        ]
+      }
+    ],
+    "input_kind": "synthetic_fixture"
+  },
+  {
+    "app_name": "Yandex_Maps",
+    "source": "apk/Yandex_Maps.apk",
+    "sdk_count": 4,
+    "detected_sdks": [
+      "appmetrica",
+      "yandex-maps",
+      "firebase-analytics",
+      "firebase-crashlytics"
+    ],
+    "matches": [
+      {
+        "sdk_id": "appmetrica",
+        "sdk_name": "Yandex AppMetrica",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.metrica",
+          "dex package: io.appmetrica.analytics",
+          "dex signature: io.appmetrica.analytics.internal.AppMetricaService",
+          "manifest: io.appmetrica.analytics.internal.AppMetricaService",
+          "native library: lib/arm64-v8a/libappmetrica-native.so"
+        ]
+      },
+      {
+        "sdk_id": "yandex-maps",
+        "sdk_name": "Yandex MapKit SDK",
+        "category": "maps",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.mapkit",
+          "native library: lib/arm64-v8a/libmaps-mobile.so"
+        ]
+      },
+      {
+        "sdk_id": "firebase-analytics",
+        "sdk_name": "Google Analytics for Firebase",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.google.firebase.analytics",
+          "dex signature: com.google.android.gms.measurement.AppMeasurementService",
+          "manifest: com.google.android.gms.measurement.AppMeasurementService"
+        ]
+      },
+      {
+        "sdk_id": "firebase-crashlytics",
+        "sdk_name": "Firebase Crashlytics",
+        "category": "crash_reporting",
+        "confidence": "medium",
+        "evidence": [
+          "native library: lib/arm64-v8a/libcrashlytics.so"
+        ]
+      }
+    ],
+    "input_kind": "synthetic_fixture"
+  },
+  {
+    "app_name": "Yandex_Music",
+    "source": "apk/Yandex_Music.apk",
+    "sdk_count": 4,
+    "detected_sdks": [
+      "appmetrica",
+      "yandex-ads",
+      "firebase-fcm",
+      "google-signin"
+    ],
+    "matches": [
+      {
+        "sdk_id": "appmetrica",
+        "sdk_name": "Yandex AppMetrica",
+        "category": "analytics",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.metrica",
+          "dex package: io.appmetrica.analytics",
+          "dex signature: io.appmetrica.analytics.internal.AppMetricaService",
+          "manifest: io.appmetrica.analytics.internal.AppMetricaService"
+        ]
+      },
+      {
+        "sdk_id": "yandex-ads",
+        "sdk_name": "Yandex Mobile Ads SDK",
+        "category": "ads",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.yandex.mobile.ads",
+          "dex signature: com.yandex.mobile.ads.common.AdActivity",
+          "manifest: com.yandex.mobile.ads.common.AdActivity"
+        ]
+      },
+      {
+        "sdk_id": "firebase-fcm",
+        "sdk_name": "Firebase Cloud Messaging",
+        "category": "push",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.google.firebase.messaging",
+          "dex signature: com.google.firebase.messaging.FirebaseMessagingService",
+          "manifest: com.google.firebase.messaging.FirebaseMessagingService"
+        ]
+      },
+      {
+        "sdk_id": "google-signin",
+        "sdk_name": "Google Sign-In (Google Play services Auth)",
+        "category": "auth",
+        "confidence": "high",
+        "evidence": [
+          "dex package: com.google.android.gms.auth.api.signin",
+          "dex signature: com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+          "manifest: com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+        ]
+      }
+    ],
+    "input_kind": "synthetic_fixture"
+  }
+]

@@ -1,0 +1,18 @@
+Ссылки на страницы получения приложений (проверяй версию, package name и формат файла перед анализом):
+
+Ozon — официальный сайт: https://www.ozon.ru/app/ozon
+2ГИС — RuStore: https://www.rustore.ru/catalog/app/ru.dublgis.dgismobile
+Яндекс Карты — RuStore: https://www.rustore.ru/catalog/app/ru.yandex.yandexmaps
+Авито — RuStore: https://www.rustore.ru/catalog/app/com.avito.android
+Т-Банк — APKMirror: https://www.apkmirror.com/apk/tinkoff-bank/t-bank/tinkoff-6-24-0-release/
+Сбер — официальный сайт: https://apps.sber.ru/apps/sberbank-online/
+Wildberries — APKMirror: https://www.apkmirror.com/apk/wildberries-llc/wildberries/
+RUTUBE — официальный APK: https://rutube.ru/androidapp/
+Яндекс Музыка — RuStore: https://www.rustore.ru/catalog/app/ru.yandex.music
+Telegram — официальный сайт: https://telegram.org/android (пакет с сайта может называться org.telegram.messenger.web; если в CSV нужен org.telegram.messenger, выбирай соответствующую сборку магазина)
+
+ВАЖНО:
+- Ссылка на страницу приложения не всегда означает прямую ссылку на один .apk.
+- APKMirror и другие каталоги могут предлагать APK Bundle / split APK / XAPK / APKM. Не переименовывай их в .apk.
+- Для Сбера и банковских приложений предпочитай официальные источники.
+- Сверяй package name с apps_analysis_reference.csv.
